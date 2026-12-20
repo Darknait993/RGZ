@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Свежий Урожай</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🥕 Свежий Урожай</div>
+    <nav class="main-nav">
+      <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main>
+    <section class="contacts-hero">
+      <h1>Свяжитесь с нами</h1>
+      <p>Мы всегда рады вашим вопросам и заказам</p>
+    </section>
+
+    <section class="contacts-content">
+      <div class="contacts-info">
+        <h2>Наши контакты</h2>
+        <p class="contact-phone">8 (800) 123-45-67</p>
+        <p>Email: <a href="mailto:info@freshveg.ru">info@freshveg.ru</a></p>
+        <p>Телефон: <a href="tel:+78001234567">8 (800) 123-45-67</a></p>
+        <p>Адрес: г. Москва, ул. Фермерская, д. 15</p>
+        <p>Часы работы: Пн-Вс 8:00–20:00</p>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <fieldset>
+          <legend>Форма обратной связи</legend>
+          <label>Имя: <input type="text" name="name" required placeholder="Иван"></label>
+          <label>Email: <input type="email" name="email" required placeholder="example@mail.ru"></label>
+          <label>Телефон: <input type="tel" name="phone" pattern="[0-9+\-\s()]{10,}" placeholder="+7 (999) 123-45-67"></label>
+          <label>Тема:
+            <select name="topic">
+              <option>Заказ овощей</option>
+              <option>Доставка</option>
+              <option>Сотрудничество</option>
+              <option>Другое</option>
+            </select>
+          </label>
+          <label>Сообщение: <textarea name="message" rows="4" placeholder="Ваш вопрос..."></textarea></label>
+          <label>Желаемая дата доставки: <input type="date" name="date"></label>
+          <label>Любимый цвет упаковки: <input type="color" name="color" value="#4CAF50"></label>
+          <label>Прикрепить фото: <input type="file" name="file" accept="image/*"></label>
+          <label><input type="checkbox" name="agree" required> Согласен на обработку данных</label>
+          <button type="submit" class="btn">Отправить</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Свежий Урожай</p>
+    <p><a href="mailto:info@freshveg.ru">info@freshveg.ru</a> | <a href="tel:+78001234567">8 (800) 123-45-67</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

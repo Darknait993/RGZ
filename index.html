@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Свежий Урожай — фермерские овощи с доставкой</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🥕 Свежий Урожай</div>
+    <nav class="main-nav">
+      <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Свежие фермерские овощи с доставкой на дом</h1>
+      <p>Выращиваем с любовью, доставляем с заботой</p>
+      <a href="catalog.html" class="btn btn-order">Перейти в каталог</a>
+    </section>
+
+    <section class="features">
+      <h2>Почему выбирают нас</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <h3>🌱 Органика</h3>
+          <p>Без пестицидов и химии</p>
+        </article>
+        <article class="feature-card">
+          <h3>🚚 Быстрая доставка</h3>
+          <p>В течение 2 часов по городу</p>
+        </article>
+        <article class="feature-card">
+          <h3>💰 Честные цены</h3>
+          <p>Напрямую от фермера</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="popular">
+      <h2>Популярные товары</h2>
+      <div class="catalog-grid">
+        <article class="product-card" data-category="root">
+          <img src="carrot.jpg" alt="Морковь">
+          <h3>Морковь</h3>
+          <p class="price">75 ₽/кг</p>
+          <button class="btn btn-order">Заказать</button>
+        </article>
+        <article class="product-card" data-category="fruit">
+          <img src="tomato.jpg" alt="Помидор">
+          <h3>Помидор</h3>
+          <p class="price">180 ₽/кг</p>
+          <button class="btn btn-order">Заказать</button>
+        </article>
+        <article class="product-card" data-category="root">
+          <img src="potato.jpg" alt="Картофель">
+          <h3>Картофель</h3>
+          <p class="price">45 ₽/кг</p>
+          <button class="btn btn-order">Заказать</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальное окно -->
+  <div id="booking-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Оформление заказа</h2>
+      <form id="order-form">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="tel" placeholder="Телефон" required>
+        <input type="date" required>
+        <button type="submit">Подтвердить</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 Свежий Урожай</p>
+    <p>
+      <a href="mailto:info@freshveg.ru">info@freshveg.ru</a> |
+      <a href="tel:+78001234567">8 (800) 123-45-67</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

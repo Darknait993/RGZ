@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Свежий Урожай</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-hero { background: linear-gradient(135deg, #4CAF50, #8BC34A); color: white; padding: 60px 20px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🥕 Свежий Урожай</div>
+    <nav class="main-nav">
+      <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <h1>О нашей ферме</h1>
+      <p>Более 15 лет мы выращиваем овощи для вашей семьи</p>
+    </section>
+
+    <section class="about-content">
+      <article>
+        <h2>Наша история</h2>
+        <p>Ферма «Свежий Урожай» была основана в 2010 году. Мы начинали с небольшого огорода, а сегодня наши поля занимают более 50 гектаров.</p>
+      </article>
+
+      <aside class="glossary">
+        <h2>Глоссарий</h2>
+        <dl>
+          <dt>Органические овощи</dt>
+          <dd>Выращены без синтетических удобрений.</dd>
+          <dt>Сезонные продукты</dt>
+          <dd>Собраны в естественный период созревания.</dd>
+          <dt>Фермерское хозяйство</dt>
+          <dd>Семейное предприятие малого масштаба.</dd>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="price-section">
+      <h2>Прайс-лист</h2>
+      <table class="price-table">
+        <caption>Цены на сезон 2026 года</caption>
+        <thead>
+          <tr>
+            <th rowspan="2">Категория</th>
+            <th colspan="2">Цена за 1 кг</th>
+            <th rowspan="2">Срок хранения</th>
+          </tr>
+          <tr>
+            <th>Опт</th>
+            <th>Розница</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Корнеплоды</td><td>45 ₽</td><td>75 ₽</td><td>до 3 месяцев</td></tr>
+          <tr><td>Листовые</td><td>80 ₽</td><td>130 ₽</td><td>до 7 дней</td></tr>
+          <tr><td>Плодовые</td><td>100 ₽</td><td>180 ₽</td><td>до 14 дней</td></tr>
+          <tr><td>Бобовые</td><td>90 ₽</td><td>150 ₽</td><td>до 10 дней</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="calculator">
+      <h2>Калькулятор расходов</h2>
+      <div class="calc-form">
+        <label>Количество позиций в неделю:
+          <input type="range" id="items-count" min="1" max="20" value="5">
+          <span id="items-value">5</span>
+        </label>
+        <label>Количество недель:
+          <input type="number" id="weeks-count" value="4" min="1">
+        </label>
+        <button onclick="calculate()">Рассчитать</button>
+        <p class="result">Итого: <span id="calc-result">0</span> ₽</p>
+      </div>
+    </section>
+
+    <section class="steps">
+      <h2>Как мы работаем</h2>
+      <ol>
+        <li>Вы выбираете овощи в каталоге</li>
+        <li>Оформляете заказ на сайте</li>
+        <li>Мы собираем свежий урожай</li>
+        <li>Доставляем в течение 2 часов</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Свежий Урожай</p>
+    <p><a href="mailto:info@freshveg.ru">info@freshveg.ru</a> | <a href="tel:+78001234567">8 (800) 123-45-67</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Свежий Урожай</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .catalog-hero { background: linear-gradient(135deg, #4CAF50, #8BC34A); color: white; padding: 60px 20px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🥕 Свежий Урожай</div>
+    <nav class="main-nav">
+      <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main>
+    <section class="catalog-hero">
+      <h1>Каталог овощей</h1>
+      <p>Выберите категорию для фильтрации</p>
+    </section>
+
+    <section class="filters">
+      <button class="filter-btn" data-category="all">Все</button>
+      <button class="filter-btn" data-category="root">Корнеплоды</button>
+      <button class="filter-btn" data-category="leaf">Листовые</button>
+      <button class="filter-btn" data-category="fruit">Плодовые</button>
+      <button class="filter-btn" data-category="legume">Бобовые</button>
+    </section>
+
+    <section class="catalog-grid">
+      <article class="product-card" data-category="root">
+        <img src="carrot.jpg" alt="Морковь">
+        <h3>Морковь</h3>
+        <p>Сладкая, сочная, идеальна для салатов</p>
+        <p class="price">75 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+      <article class="product-card" data-category="root">
+        <img src="potato.jpg" alt="Картофель">
+        <h3>Картофель</h3>
+        <p>Рассыпчатый, универсальный сорт</p>
+        <p class="price">45 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+      <article class="product-card" data-category="root">
+        <img src="onion.jpg" alt="Лук">
+        <h3>Лук репчатый</h3>
+        <p>Острый, ароматный</p>
+        <p class="price">55 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+      <article class="product-card" data-category="leaf">
+        <img src="cucumber.jpg" alt="Огурец">
+        <h3>Огурец</h3>
+        <p>Хрустящий, без горечи</p>
+        <p class="price">120 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+      <article class="product-card" data-category="fruit">
+        <img src="tomato.jpg" alt="Помидор">
+        <h3>Помидор</h3>
+        <p>Спелый, ароматный</p>
+        <p class="price">180 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+      <article class="product-card" data-category="fruit">
+        <img src="pepper.jpg" alt="Перец">
+        <h3>Перец болгарский</h3>
+        <p>Сладкий, мясистый</p>
+        <p class="price">220 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+      <article class="product-card" data-category="legume">
+        <img src="peas.jpg" alt="Горох">
+        <h3>Горох зелёный</h3>
+        <p>Молодой, сладкий</p>
+        <p class="price">150 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+      <article class="product-card" data-category="legume">
+        <img src="beans.jpg" alt="Фасоль">
+        <h3>Фасоль стручковая</h3>
+        <p>Нежная, без волокон</p>
+        <p class="price">170 ₽/кг</p>
+        <button class="btn btn-order">Заказать</button>
+      </article>
+    </section>
+  </main>
+
+  <div id="booking-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Оформление заказа</h2>
+      <form id="order-form">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="tel" placeholder="Телефон" required>
+        <input type="date" required>
+        <button type="submit">Подтвердить</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 Свежий Урожай</p>
+    <p><a href="mailto:info@freshveg.ru">info@freshveg.ru</a> | <a href="tel:+78001234567">8 (800) 123-45-67</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

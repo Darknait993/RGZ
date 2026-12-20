@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Свежий Урожай</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🥕 Свежий Урожай</div>
+    <nav class="main-nav">
+      <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main>
+    <section class="gallery-hero">
+      <h1>Галерея нашей фермы</h1>
+      <p>Посмотрите, как растут ваши овощи</p>
+    </section>
+
+    <section class="carousel">
+      <div class="carousel-container">
+        <div class="carousel-slide active"><img src="farm1.jpg" alt="Поля фермы"></div>
+        <div class="carousel-slide"><img src="farm2.jpg" alt="Теплицы"></div>
+        <div class="carousel-slide"><img src="farm3.jpg" alt="Сбор урожая"></div>
+      </div>
+      <button class="carousel-prev">‹</button>
+      <button class="carousel-next">›</button>
+      <div class="carousel-dots"></div>
+    </section>
+
+    <section class="gallery-grid">
+      <figure><img src="carrot.jpg" alt="Морковь на грядке"><figcaption>Морковь</figcaption></figure>
+      <figure><img src="tomato.jpg" alt="Помидоры в теплице"><figcaption>Помидоры</figcaption></figure>
+      <figure><img src="cucumber.jpg" alt="Огурцы"><figcaption>Огурцы</figcaption></figure>
+      <figure><img src="pepper.jpg" alt="Перец"><figcaption>Перец</figcaption></figure>
+      <figure><img src="potato.jpg" alt="Картофельное поле"><figcaption>Картофель</figcaption></figure>
+      <figure><img src="onion.jpg" alt="Луковые грядки"><figcaption>Лук</figcaption></figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Свежий Урожай</p>
+    <p><a href="mailto:info@freshveg.ru">info@freshveg.ru</a> | <a href="tel:+78001234567">8 (800) 123-45-67</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
